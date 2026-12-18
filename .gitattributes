@@ -340,3 +340,6 @@ composer.lock      linguist-generated
 
 # JFW 공통 정책 - Markdown 작업본은 모든 운영체제에서 LF
 *.md        text eol=lf
+
+# JFW 공통 정책 - 이 파일들의 작업본은 모든 운영체제에서 LF
+*.json      text eol=lf
